@@ -4,11 +4,15 @@ O DDD é uma metodologia para modelagem de software e processos, que aplica o co
 
 # Mas, o que é um domínio?
 
-A definição geral de domínio é _uma esfera de conhecimento e/ou atividade_. Trazendo este conceito para a perspectiva da engenharia de software, pode-se então definir o domínio como _uma esfera de conhecimento e/ou atividade cuja lógica da aplicação está adequadamente contextualizada_.
-
+A definição geral de domínio é "_uma esfera de conhecimento e/ou atividade_". Trazendo este conceito para a perspectiva da engenharia de software, pode-se então definir o domínio como "_uma esfera de conhecimento e/ou atividade cuja lógica da aplicação está adequadamente contextualizada_".
 
 # Qual é o objetivo do DDD?
 
-Como toda metodologia de desenvolvimento, o DDD visa modelar um sistema de acordo com as necessidades
+Como toda estratégia de design de software, o DDD visa modelar um sistema de acordo com as necessidades e requisitos de negócio. O diferencial do DDD, no entanto, está em sua filosofia. Na visão do DDD, o principal desafio da engenharia de software reside na **complexidade** dos sistemas em si, que se agrava ainda mais à medida que esses sistemas crescem. 
+
+# Sob a perspectiva do DDD, o que é complexidade?
+
+Comumente, entendemos complexidade como uma dificuldade técnica ou tecnológica (por exemplo: "_precisamos de tecnologia X para poder fazer Y!_").
+É importante salientar que a complexidade definida pelo DDD não abrange apenas um desafio tecnológico, mas também se refere a complexidades
 
 <img src="https://i.imgur.com/oAMEeg7.jpg" width="600"/>
