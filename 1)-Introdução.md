@@ -16,7 +16,7 @@ Como toda estratégia de design de software, o DDD visa modelar um sistema de ac
 
 ## Sob a perspectiva do DDD, o que é complexidade?
 
-Comumente, entendemos complexidade como uma dificuldade técnica ou tecnológica (por exemplo: "_precisamos de tecnologia X para poder fazer Y!_"). No entanto, o DDD enxerga a complexidade como algo conceitual e sistêmico, sendo identificada como uma falha na modelagem do problema e no entendimento do domínio ao qual a aplicação pertence. Em outras palavras, o problema da complexidade é um erro de design.
+Comumente, entendemos complexidade como uma dificuldade técnica ou tecnológica (por exemplo: "_precisamos de tecnologia X para poder fazer Y!_"). No entanto, o DDD enxerga a complexidade como algo conceitual e menos evidente, sendo identificada como uma falha na modelagem do problema e no entendimento do domínio ao qual a aplicação pertence. Em outras palavras, o problema da complexidade é um erro de design.
 
 ## Se o DDD entende a complexidade como um erro de design, quais fatores contribuem para esta falha?
 
