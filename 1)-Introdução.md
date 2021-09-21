@@ -26,6 +26,8 @@ Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente lig
 
 <img src="https://images.prismic.io/sketchplanations/6fb270e5-9fc4-4506-b78f-8e4db9aec175_175174474143.jpg?auto=format&ixlib=react-9.0.3&h=1887.557603686636&w=1600&q=75&dpr=1" width="600"/>
 
+Observe exemplo ilustrado acima: o _layout_ escolhido para formar e organizar nossas equipes refletirá no modelo arquitetural do sistema que estas equipes desenvolverão.
+
 ## Desafios de um bom design de software
 
 :x: **Tentar resolver problemas de design com tecnologias**: É comum recorrermos a _frameworks_, ferramentas e tecnologias para cobrir ou sanar problemas de design em aplicações. Esta ação (ainda que bem intencionada) geralmente cria efeitos colaterais, desencadeando novos problemas. Isso acontece porque, quando colocamos a tecnologia na frente do design, estamos aplicando uma solução imediata, que não leva em consideração as dependências externas e a visão geral do produto a médio e longo prazo. É importante que nossa solução nasça do design e que as tecnologias sejam vistas como facilitadoras para materializar a solução que desenhamos.
