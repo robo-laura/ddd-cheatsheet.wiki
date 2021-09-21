@@ -26,6 +26,12 @@ Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente lig
 
 <img src="https://i.imgur.com/oAMEeg7.jpg" width="600"/>
 
-## Outros impeditivos para um bom design
+## Desafios de um bom design de software
 
-* **Tentar resolver problemas de modelagem, regras de negócio ou design com tecnologias**: Existe uma tendência natural em recorrer a frameworks, ferramentas e tecnologias para cobrir ou sanar um problema de negócio. Esta ação (ainda que bem intencionada) geralmente cria efeitos colaterais, desencadeando novos problemas. Isso acontece porque, quando colocamos a tecnologia na frente do design, estamos aplicando uma solução imediata, que não leva em consideração as dependências externas e a visão geral do produto a médio e longo prazo. É importante que nossas soluções nasçam do design e que as tecnologias sejam apenas auxiliadoras para materializar tais soluções.
+:x: **Tentar resolver problemas de design com tecnologias**: É comum recorrermos a _frameworks_, ferramentas e tecnologias para cobrir ou sanar problemas de design em aplicações. Esta ação (ainda que bem intencionada) geralmente cria efeitos colaterais, desencadeando novos problemas. Isso acontece porque, quando colocamos a tecnologia na frente do design, estamos aplicando uma solução imediata, que não leva em consideração as dependências externas e a visão geral do produto a médio e longo prazo. É importante que nossa solução nasça do design e que as tecnologias sejam vistas como facilitadoras para materializar a solução que desenhamos.
+
+:x: **Modelar os dados sem entender profundamente as necessidades do produto**: É importante que priorizemos adquirir e mapear o maior volume de conhecimento possível acerca do produto antes de iniciar a modelagem dos dados, pois é o entendimento do produto que nos capacita a interpretar os dados da forma correta.
+
+:heavy_check_mark: **Nomear objetos, funções e módulos é coisa SÉRIA**: O DDD acredita que a linguagem é a **peça-chave** do design de sistemas, pois o vocabulário do produto é o elemento responsável por associar o seu modelo mental com o código-fonte. Ou seja, a linguagem é a ponte que conecta o design com a implementação do produto no mundo real.
+
+:heavy_check_mark: **Não existe ausência de design, apenas design efetivo ou ruim**: Há uma falsa ideia de que é perfeitamente possível construir software "sem" design. O argumento que alguns levantam é que se nos atermos apenas ao código, chegaremos a uma solução mais enxuta e isenta dos desafios inerentes ao processo de modelagem. O problema é que, no fim das contas, a própria abordagem de concentrar-se no código não deixa de ser uma filosofia de design. Ou seja, **todo** software possui design, seja ele bom ou ruim.
