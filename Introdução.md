@@ -4,7 +4,7 @@ O DDD é uma metodologia para modelagem de software e processos, que aplica o co
 
 # Mas, o que é um domínio?
 
-A definição geral de domínio é _uma esfera de conhecimento e/ou atividade_. Trazendo este conceito para a perspectiva da engenharia de software, um domínio é essencialmente uma esfera de conhecimento e/ou atividade na qual a lógica de uma determinada aplicação está devidamente contextualizada.
+A definição geral de domínio é _uma esfera de conhecimento e/ou atividade_. Trazendo este conceito para a perspectiva da engenharia de software, um domínio é essencialmente uma esfera de conhecimento e/ou atividade cuja lógica da aplicação está adequadamente contextualizada.
 
 
 # Qual é o objetivo do DDD?
