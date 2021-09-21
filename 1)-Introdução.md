@@ -28,4 +28,4 @@ Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente lig
 
 ## Outros impeditivos para um bom design
 
-* **Tentar resolver problemas de modelagem, regras de negócio ou design com tecnologias**
+* **Tentar resolver problemas de modelagem, regras de negócio ou design com tecnologias**: Existe uma tendência natural em recorrer a frameworks, ferramentas e tecnologias para cobrir ou sanar um problema de negócio. Esta ação (ainda que bem intencionada) geralmente cria efeitos colaterais, desencadeando novos problemas. Isso acontece porque, quando colocamos a tecnologia na frente do design, estamos aplicando uma solução imediata, que não leva em consideração as dependências externas e a visão geral do produto a médio e longo prazo. É importante que nossas soluções nasçam do design e que as tecnologias sejam apenas auxiliadoras para materializar tais soluções.
