@@ -35,3 +35,5 @@ Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente lig
 :heavy_check_mark: **Nomear objetos, funções e módulos é coisa SÉRIA**: O DDD acredita que a linguagem é a **peça-chave** do design de sistemas, pois o vocabulário do produto é o elemento responsável por associar o seu modelo mental com o código-fonte. Ou seja, a linguagem é a ponte que conecta o design com a implementação do produto no mundo real.
 
 :heavy_check_mark: **Não existe ausência de design, apenas design efetivo ou design ruim**: Há uma falsa ideia de que é perfeitamente possível construir software "sem" design. Alguns dizem que "_se nos atermos apenas ao código e a implementação, chegaremos a uma solução mais simples e isenta dos desafios de modelagem_". No entanto, observe que a própria abordagem de concentrar-se na implementação não deixa de ser uma filosofia de design. Ou seja, **todo** software possui design, seja ele efetivo ou ruim.
+
+:warning: **Lembre-se, o design efetivo nos conduz ao entendimento correto do produto e possibilita o desenvolvimento de software que supre as necessidades de negócio de forma escalável e flexível!**
