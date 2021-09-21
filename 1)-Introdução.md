@@ -20,12 +20,13 @@ Comumente, entendemos complexidade como uma dificuldade técnica ou tecnológica
 
 ## Se o DDD entende a complexidade como um erro de design, quais fatores contribuem para esta falha?
 
-Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente ligadas ao modo como nossas equipes estão organizadas e se comunicam. A Lei de Conway, frequentemente citada pelos proponentes do DDD, sintetiza esta preocupação de forma bastante clara:
+Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente ligadas ao modo como nossas equipes estão organizadas e se comunicam. A lei de Conway, frequentemente citada pelos proponentes do DDD, sintetiza esta preocupação de forma bastante clara:
 
-"_A arquitetura de um sistema é sempre uma cópia da estrutura de comunicação da organização que o desenvolveu._"
+> "**_A arquitetura de um sistema é sempre uma cópia da estrutura de comunicação da organização que o desenvolveu._**"
+
 
 <img src="https://i.imgur.com/oAMEeg7.jpg" width="600"/>
 
 ## Outros impeditivos para um bom design
 
-* 
+* **Tentar resolver problemas de modelagem, regras de negócio ou design com tecnologias**
