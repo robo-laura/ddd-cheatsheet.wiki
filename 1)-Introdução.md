@@ -24,7 +24,7 @@ Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente lig
 
 > "**_A arquitetura de um sistema é sempre uma cópia da estrutura de comunicação da organização que o desenvolveu._**"
 
-<br><br>
+<br>
 <img src="https://images.prismic.io/sketchplanations/6fb270e5-9fc4-4506-b78f-8e4db9aec175_175174474143.jpg?auto=format&ixlib=react-9.0.3&h=1887.557603686636&w=1600&q=75&dpr=1" width="600"/>
 <br><br>
 
