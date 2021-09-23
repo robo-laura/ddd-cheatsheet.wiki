@@ -30,7 +30,7 @@ Observe o exemplo ilustrado acima: o _layout_ escolhido para formar e organizar 
 
 :x: **Tentar resolver problemas de modelagem com tecnologias**: É comum recorrermos a _frameworks_, ferramentas e tecnologias para cobrir ou sanar problemas de design em aplicações. Esta ação (ainda que bem intencionada) geralmente cria efeitos colaterais, desencadeando novos problemas. Isso acontece porque, quando colocamos a tecnologia antes da modelagem, estamos aplicando uma solução imediata, que não leva em consideração as dependências externas e a visão geral do produto a médio e longo prazo. É importante que nossa solução nasça do design e que as tecnologias sejam vistas como facilitadoras para materializar a solução que desenhamos.
 
-:x: **Modelar os dados antes de modelar a aplicação**: É importante que priorizemos adquirir e mapear o maior volume de conhecimento possível acerca do produto antes de iniciar a modelagem dos dados, pois é o entendimento do produto que nos capacita a interpretar os dados da forma correta.
+:x: **Modelar os dados antes de modelar a aplicação**: É importante que priorizemos adquirir e mapear o maior volume de conhecimento possível acerca do problema antes de iniciar a modelagem dos dados, pois é o entendimento da aplicação que nos capacita a interpretar os dados da forma correta.
 
 :heavy_check_mark: **Nomear objetos, funções e módulos é coisa SÉRIA**: O DDD acredita que a linguagem é a **peça-chave** da modelagem de sistemas, pois o vocabulário do produto é o elemento responsável por associar os modelos abstratos com o código-fonte. Ou seja, a linguagem é a ponte que conecta o design com a implementação do produto no mundo real.
 
