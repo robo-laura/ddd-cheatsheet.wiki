@@ -42,4 +42,18 @@ Considere uma empresa de publicidade e mídias digitais. Seus subdomínios core 
 * **Suporte**: Subdomínios de suporte possuem baixa complexidade e geralmente estão associados a processos simples que dificilmente mudam com o tempo.
 
 <img src="https://github.com/robo-laura/ddd-cheatsheet/blob/67a8cb1f4f04b9eb4abc9d88866d28bd30c18e59/img/2_1_subdomains.png" width="600"/>
+<br><br>
 
+## Identificando as fronteiras entre subdomínios
+Um dos principais desafios ao modelar sistemas com DDD é entender em qual etapa um subdomínio termina e outro se inicia. Como pontapé inicial, é recomendado que observemos as estruturas já existentes para que possamos começar este mapeamento. Por exemplo, as equipes de marketing, comercial e financeiro são fortes indicativos de que atuam em áreas separadas e portanto podemos iniciar a divisão de subdomínios a com base nesses aspectos. Porém, ainda que esse seja um bom início do processo de modelagem, o problema se torna difícil conforme mergulhamos nos detalhes e processos internos. Até onde devemos dividir os processos em múltiplos subdomínios? Como saber quando é o momento de parar?
+
+### Subdomínios são casos de uso correlacionados
+De um ponto de vista técnico, subdomínios são apenas conjuntos de casos de uso que se relacionam. Tais casos de uso geralmente envolvem os mesmos atores e entidades, bem como manipulam as mesmas estruturas de dados. Considere o exemplo abaixo: Em uma empresa de e-commerce, os casos de uso para o gateway de pagamentos com cartão de crédito estão profundamente relacionados entre si, compartilhando os mesmos atores, entidades e estruturas de dados. Desta forma, todos estes casos de uso se encontram no mesmo subdomínio, que pode ser chamado de **pagamento com cartão de crédito**.
+
+<img src="https://github.com/robo-laura/ddd-cheatsheet/blob/590f168ab901d98fa254e1813a9d9e505cf79757/img/2_2_sub_use_case.png" width="600"/>
+<br><br>
+
+### Foque no essencial!
+O propósito dos subdomínios é desacoplar um número excessivo de processos a fim de facilitar as decisões de design. Entretanto, nem todo processo de negócio está ligado a software. Em alguns casos, até mesmo atividades que geram grande diferencial competitivo podem estar completamente desassociadas ao software desenvolvido pela organização.
+
+Quando aplicamos o DDD, é importante lembrar que queremos mapear os processos que são importantes para o software. Ainda que existam partes importantes do negócio que estão fora da aplicação, o foco do DDD é entender o que queremos que o software faça. **Portanto, concentre-se nas regras de negócio que são importantes para que o software funcione de acordo com as expectativas definidas.**
