@@ -32,7 +32,7 @@ Observe o exemplo ilustrado acima: o _layout_ escolhido para formar e organizar 
 
 :x: **Modelar os dados antes de modelar a aplicação**: É importante que priorizemos adquirir e mapear o maior volume de conhecimento possível acerca do problema antes de iniciar a modelagem dos dados, pois é o entendimento da aplicação que nos capacita a interpretar os dados da forma correta.
 
-:heavy_check_mark: **Nomear objetos, funções e módulos é coisa SÉRIA**: O DDD acredita que a linguagem é a **peça-chave** da modelagem de sistemas, pois é o vocabulário da equipe que desenvolve a solução que associa os modelos desenhados com o código-fonte. Ou seja, a linguagem é a ponte que conecta o design com a implementação do produto no mundo real.
+:heavy_check_mark: **Nomear objetos, funções e módulos é coisa SÉRIA**: O DDD acredita que a linguagem é a **peça-chave** da modelagem de sistemas, pois é o vocabulário da equipe desenvolvedora que associa os modelos desenhados com o código-fonte. Ou seja, a linguagem é a ponte que conecta o design com a implementação do produto no mundo real.
 
 :heavy_check_mark: **Não existe ausência de design, existe apenas design efetivo ou design ruim**: Há uma falsa ideia de que é perfeitamente possível construir software isento de design. Alguns dizem que "_se nos atermos apenas ao código e a implementação, chegaremos a uma solução mais simples, livre dos desafios de modelagem_". No entanto, observe que a própria abordagem de concentrar-se na implementação não deixa de ser uma filosofia de design. Ou seja, **todo** software possui design, seja ele efetivo ou ruim.
 
