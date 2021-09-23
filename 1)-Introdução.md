@@ -8,15 +8,15 @@ Como toda estratégia de modelagem de software, o DDD busca produzir um sistema 
 
 ## Sob a perspectiva do DDD, o que é complexidade?
 
-Comumente, entendemos complexidade como um elemento técnico ou tecnológico (por exemplo: "_precisamos de ferramenta X para poder fazer Y!_"). No entanto, o DDD enxerga a complexidade como algo subjacente ao desenho do sistema, ou seja, é um problema de modelagem.
+Comumente, entendemos complexidade como um elemento técnico ou tecnológico (por exemplo: "_precisamos de ferramenta X para poder fazer Y!_"). No entanto, o DDD enxerga a complexidade como algo subjacente à implantação do sistema, ou seja, é um desafio de modelagem.
 
 ## Na visão do DDD, o que é modelagem/design?
 
 De forma geral, design pode ser definido como o processo de aquisição, organização e comunicação do conhecimento para desenvolver um sistema.
 
-## Se o DDD entende a complexidade como um problema de design, quais fatores contribuem para o surgimento destes problemas?
+## Se o DDD entende a complexidade como um desafio de design, quais fatores contribuem para o surgimento deste desafio?
 
-Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente ligadas ao modo como nossas equipes estão organizadas e se comunicam. A lei de Conway, frequentemente citada pelos proponentes do DDD, sintetiza esta preocupação:
+Para o DDD, a dificuldade em modelar aspectos complexos de um sistema está intrinsecamente ligada ao modo como nossas equipes estão organizadas e se comunicam. A lei de Conway, frequentemente citada pelos proponentes do DDD, sintetiza esta preocupação:
 
 > "**_A arquitetura de um sistema é sempre uma cópia da estrutura de comunicação da organização que o desenvolveu._**"
 
@@ -24,7 +24,7 @@ Para o DDD, as causas-raiz dos problemas de modelagem estão intrinsecamente lig
 <img src="https://images.prismic.io/sketchplanations/6fb270e5-9fc4-4506-b78f-8e4db9aec175_175174474143.jpg?auto=format&ixlib=react-9.0.3&h=1887.557603686636&w=1600&q=75&dpr=1" width="600"/>
 <br><br>
 
-Observe o exemplo ilustrado acima: o _layout_ escolhido para formar e organizar nossas equipes reflete no modelo do sistema que estas equipes desenvolverão. Quando dividimos nossas equipes em times menores, focados em domínios específicos, é comum que os sistemas desenvolvidos por essas equipes sejam menores e modulares, enquanto equipes maiores tenderão a desenvolver sistemas maiores e monolíticos.
+Observe o exemplo ilustrado acima: o _layout_ escolhido para formar e organizar nossas equipes reflete no modelo do sistema que estas equipes desenvolverão. Quando dividimos nossos profissionais em equipes menores, focados em domínios específicos, é comum que os sistemas desenvolvidos por eles sejam menores e modulares, enquanto equipes maiores tenderão a desenvolver sistemas maiores e complexos.
 
 ## Alguns dos principais desafios de um bom design de software
 
