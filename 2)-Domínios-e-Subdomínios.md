@@ -54,6 +54,6 @@ De um ponto de vista técnico, subdomínios são apenas conjuntos de casos de us
 <br><br>
 
 ### Foque no essencial!
-O propósito dos subdomínios é desacoplar um número excessivo de processos a fim de facilitar as decisões de design. Entretanto, nem todo processo de negócio está ligado a software. Em alguns casos, até mesmo atividades que geram grande diferencial competitivo podem estar completamente desassociadas ao software desenvolvido pela organização.
+O propósito dos subdomínios é desacoplar um número excessivo de processos a fim de facilitar as decisões de design. Entretanto, nem toda regra de negócio está ligada a software. Em alguns casos, até mesmo atividades que geram grande diferencial competitivo podem estar completamente desassociadas ao software desenvolvido pela organização.
 
-Quando aplicamos o DDD, é importante lembrar que queremos mapear os processos que são importantes para o software. Ainda que existam partes importantes do negócio que estão fora da aplicação, o foco do DDD é entender o que queremos que o software faça. **Portanto, concentre-se nas regras de negócio que são importantes para que o software funcione de acordo com as expectativas definidas.**
+Por isso, ao aplicar o DDD, é importante lembrar que queremos mapear os processos que são importantes para o software. Ainda que existam outras partes essenciais do negócio, o foco do DDD é entender o que queremos que o software faça. **Portanto, concentre-se nas regras de negócio que são importantes para que o software funcione de acordo com as expectativas definidas.**
