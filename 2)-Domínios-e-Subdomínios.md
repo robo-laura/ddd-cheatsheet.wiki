@@ -3,7 +3,7 @@
 A definição geral de domínio é "_uma esfera de conhecimento e/ou atividade_". Na visão organizacional, o domínio pode ser entendido como a sua área de atuação, por exemplo:
 
 * A FedEx realiza transporte e entrega de encomendas
-* A PayPal é uma plataforma para efetuar pagamentos e cobranças
+* A PayPal opera um gateway de pagamentos e cobranças
 * A Netflix oferece um serviço de streaming de filmes e séries
 
 Uma única organização pode atuar em múltiplos domínios. A Amazon, por exemplo, opera simultaneamente no comércio online varejista e nos serviços de infraestrutura de cloud por meio da AWS.
