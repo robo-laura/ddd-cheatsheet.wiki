@@ -41,4 +41,5 @@ Considere uma empresa de publicidade e mídias digitais. Seus subdomínios core 
 * **Genérico**: Subdomínios genéricos também são complexos, sendo esta a principal razão pela qual é recomendado que este tipo de domínio adote soluções já difundidas pela indústria, pois são problemas complexos que não trazem diferencial competitivo para a organização.
 * **Suporte**: Subdomínios de suporte possuem baixa complexidade e geralmente estão associados a processos que dificilmente mudam com o tempo.
 
-https://github.com/robo-laura/ddd-cheatsheet/blob/67a8cb1f4f04b9eb4abc9d88866d28bd30c18e59/img/2_1_subdomains.png
+<img src="https://github.com/robo-laura/ddd-cheatsheet/blob/67a8cb1f4f04b9eb4abc9d88866d28bd30c18e59/img/2_1_subdomains.png" width="600"/>
+
