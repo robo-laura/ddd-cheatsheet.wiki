@@ -35,4 +35,7 @@ A principal característica de um subdomínio de suporte é a baixa complexidade
 
 Considere uma empresa de publicidade e mídias digitais. Seus subdomínios core podem ser identificados como: otimizar a qualidade/eficácia de suas propagandas, identificar a melhor propaganda para cada público e minimizar o custo de divulgação. Porém, para atingir sucesso nesses subdomínios, a organização precisa catalogar seus materiais de divulgação. O modo como a empresa fará isso não cria um diferencial competitivo em relação a outros serviços disponíveis no mercado. No entanto, catalogar o material é de extrema importância para todos os outros processos que compõem este domínio.
 
-  
+## Distinguindo os tipos de subdomínio
+
+### Complexidade
+**Core:** Subdomínios do tipo core são geralmente complexos
